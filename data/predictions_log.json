@@ -1733,6 +1733,172 @@
         "predicted_xp": 21.2
       }
     ],
+    "actual_points": 30,
+    "actual_by_player": [
+      {
+        "id": 1,
+        "name": "Raya",
+        "pos": "GKP",
+        "predicted_xp": 15.77,
+        "actual": 1,
+        "error": -14.77
+      },
+      {
+        "id": 115,
+        "name": "De Cuyper",
+        "pos": "DEF",
+        "predicted_xp": 18.73,
+        "actual": 1,
+        "error": -17.73
+      },
+      {
+        "id": 330,
+        "name": "Bogle",
+        "pos": "DEF",
+        "predicted_xp": 18.27,
+        "actual": 4,
+        "error": -14.27
+      },
+      {
+        "id": 8,
+        "name": "Calafiori",
+        "pos": "DEF",
+        "predicted_xp": 17.5,
+        "actual": 1,
+        "error": -16.5
+      },
+      {
+        "id": 77,
+        "name": "Adli",
+        "pos": "MID",
+        "predicted_xp": 31.19,
+        "actual": 0,
+        "error": -31.19
+      },
+      {
+        "id": 68,
+        "name": "Tavernier",
+        "pos": "MID",
+        "predicted_xp": 24.05,
+        "actual": 8,
+        "error": -16.05
+      },
+      {
+        "id": 40,
+        "name": "Rogers",
+        "pos": "MID",
+        "predicted_xp": 19.61,
+        "actual": 5,
+        "error": -14.61
+      },
+      {
+        "id": 124,
+        "name": "Gro\u00df",
+        "pos": "MID",
+        "predicted_xp": 18.88,
+        "actual": 4,
+        "error": -14.88
+      },
+      {
+        "id": 154,
+        "name": "Palmer",
+        "pos": "MID",
+        "predicted_xp": 16.77,
+        "actual": 2,
+        "error": -14.77
+      },
+      {
+        "id": 249,
+        "name": "Barry",
+        "pos": "FWD",
+        "predicted_xp": 30.8,
+        "actual": 2,
+        "error": -28.8
+      },
+      {
+        "id": 411,
+        "name": "Haaland",
+        "pos": "FWD",
+        "predicted_xp": 21.2,
+        "actual": 2,
+        "error": -19.2
+      }
+    ]
+  },
+  {
+    "gameweek": 12,
+    "logged_at": "2026-11-26T18:48:08.117070+00:00",
+    "predicted_points": 353.9,
+    "captain_id": 100,
+    "captain_name": "Carvalho",
+    "starters": [
+      {
+        "id": 572,
+        "name": "Tzolakis",
+        "pos": "GKP",
+        "predicted_xp": 14.87
+      },
+      {
+        "id": 115,
+        "name": "De Cuyper",
+        "pos": "DEF",
+        "predicted_xp": 19.46
+      },
+      {
+        "id": 330,
+        "name": "Bogle",
+        "pos": "DEF",
+        "predicted_xp": 19.06
+      },
+      {
+        "id": 8,
+        "name": "Calafiori",
+        "pos": "DEF",
+        "predicted_xp": 17.85
+      },
+      {
+        "id": 100,
+        "name": "Carvalho",
+        "pos": "MID",
+        "predicted_xp": 72.98
+      },
+      {
+        "id": 68,
+        "name": "Tavernier",
+        "pos": "MID",
+        "predicted_xp": 23.92
+      },
+      {
+        "id": 40,
+        "name": "Rogers",
+        "pos": "MID",
+        "predicted_xp": 20.7
+      },
+      {
+        "id": 124,
+        "name": "Gro\u00df",
+        "pos": "MID",
+        "predicted_xp": 20.13
+      },
+      {
+        "id": 249,
+        "name": "Barry",
+        "pos": "FWD",
+        "predicted_xp": 31.55
+      },
+      {
+        "id": 346,
+        "name": "Calvert-Lewin",
+        "pos": "FWD",
+        "predicted_xp": 20.3
+      },
+      {
+        "id": 411,
+        "name": "Haaland",
+        "pos": "FWD",
+        "predicted_xp": 20.05
+      }
+    ],
     "actual_points": null,
     "actual_by_player": null
   }
