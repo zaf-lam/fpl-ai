@@ -1,7 +1,7 @@
 {
-  "gameweek": 16,
+  "gameweek": 17,
   "mode": "transfer_advice",
-  "next_gw_points": 78.0,
+  "next_gw_points": 75.8,
   "horizon_gameweeks": 5,
   "squad": [
     {
@@ -11,50 +11,50 @@
       "team_name": "HUL",
       "pos": "GKP",
       "cost": 4.7,
-      "xp": 15.2,
-      "selected_by": 14.4,
+      "xp": 14.71,
+      "selected_by": 14.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MCI",
-          "home": false,
-          "fdr": 5,
-          "xp": 3.71
-        },
-        {
           "gw": 17,
           "opponent": "LIV",
           "home": true,
           "fdr": 4,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 18,
           "opponent": "LEE",
           "home": true,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 19,
           "opponent": "SUN",
           "home": false,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 20,
           "opponent": "NFO",
           "home": false,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
+        },
+        {
+          "gw": 21,
+          "opponent": "ARS",
+          "home": true,
+          "fdr": 4,
+          "xp": 3.59
         }
       ],
-      "career_minutes": 1350,
+      "career_minutes": 1440,
       "data_confidence": 1.0
     },
     {
@@ -64,50 +64,50 @@
       "team_name": "ARS",
       "pos": "GKP",
       "cost": 6.2,
-      "xp": 14.64,
-      "selected_by": 42.5,
+      "xp": 14.19,
+      "selected_by": 42.7,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MUN",
-          "home": true,
-          "fdr": 2,
-          "xp": 3.57
-        },
-        {
           "gw": 17,
           "opponent": "CRY",
           "home": false,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 18,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 19,
           "opponent": "IPS",
           "home": true,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 20,
           "opponent": "BRE",
           "home": true,
           "fdr": 3,
-          "xp": 3.57
+          "xp": 3.46
+        },
+        {
+          "gw": 21,
+          "opponent": "HUL",
+          "home": false,
+          "fdr": 3,
+          "xp": 3.46
         }
       ],
-      "career_minutes": 1329,
+      "career_minutes": 1419,
       "data_confidence": 1.0
     },
     {
@@ -116,51 +116,51 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "DEF",
-      "cost": 5.7,
-      "xp": 18.88,
-      "selected_by": 53.6,
+      "cost": 5.8,
+      "xp": 22.03,
+      "selected_by": 55.2,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.61
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 4.61
+          "xp": 5.38
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.38
         }
       ],
-      "career_minutes": 1228,
+      "career_minutes": 1314,
       "data_confidence": 1.0
     },
     {
@@ -169,51 +169,51 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "DEF",
-      "cost": 5.5,
-      "xp": 16.4,
-      "selected_by": 13.9,
+      "cost": 5.6,
+      "xp": 16.5,
+      "selected_by": 14.9,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.01
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 4.01
+          "xp": 4.03
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 4.03
         }
       ],
-      "career_minutes": 1290,
+      "career_minutes": 1380,
       "data_confidence": 1.0
     },
     {
@@ -222,21 +222,14 @@
       "team": 1,
       "team_name": "ARS",
       "pos": "DEF",
-      "cost": 5.6,
+      "cost": 5.5,
       "xp": 16.23,
-      "selected_by": 40.3,
+      "selected_by": 38.0,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "home": true,
-          "fdr": 2,
-          "xp": 3.96
-        },
         {
           "gw": 17,
           "opponent": "CRY",
@@ -262,6 +255,13 @@
           "gw": 20,
           "opponent": "BRE",
           "home": true,
+          "fdr": 3,
+          "xp": 3.96
+        },
+        {
+          "gw": 21,
+          "opponent": "HUL",
+          "home": false,
           "fdr": 3,
           "xp": 3.96
         }
@@ -276,50 +276,50 @@
       "team_name": "COV",
       "pos": "DEF",
       "cost": 3.9,
-      "xp": 15.04,
-      "selected_by": 6.2,
+      "xp": 15.28,
+      "selected_by": 6.0,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "BOU",
-          "home": false,
-          "fdr": 3,
-          "xp": 3.67
-        },
-        {
           "gw": 17,
           "opponent": "CHE",
           "home": true,
           "fdr": 3,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 18,
           "opponent": "BRE",
           "home": true,
           "fdr": 3,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 19,
           "opponent": "LIV",
           "home": false,
           "fdr": 4,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 20,
           "opponent": "IPS",
           "home": false,
           "fdr": 2,
-          "xp": 3.67
+          "xp": 3.73
+        },
+        {
+          "gw": 21,
+          "opponent": "EVE",
+          "home": true,
+          "fdr": 3,
+          "xp": 3.73
         }
       ],
-      "career_minutes": 1126,
+      "career_minutes": 1216,
       "data_confidence": 1.0
     },
     {
@@ -329,50 +329,50 @@
       "team_name": "HUL",
       "pos": "DEF",
       "cost": 3.9,
-      "xp": 14.8,
-      "selected_by": 5.1,
+      "xp": 14.27,
+      "selected_by": 5.0,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MCI",
-          "home": false,
-          "fdr": 5,
-          "xp": 3.61
-        },
-        {
           "gw": 17,
           "opponent": "LIV",
           "home": true,
           "fdr": 4,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 18,
           "opponent": "LEE",
           "home": true,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 19,
           "opponent": "SUN",
           "home": false,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 20,
           "opponent": "NFO",
           "home": false,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
+        },
+        {
+          "gw": 21,
+          "opponent": "ARS",
+          "home": true,
+          "fdr": 4,
+          "xp": 3.48
         }
       ],
-      "career_minutes": 1112,
+      "career_minutes": 1194,
       "data_confidence": 1.0
     },
     {
@@ -382,7 +382,7 @@
       "team_name": "BRE",
       "pos": "MID",
       "cost": 5.0,
-      "xp": 58.62,
+      "xp": 45.57,
       "selected_by": 0.0,
       "status": "a",
       "news": "",
@@ -390,148 +390,95 @@
       "captain": true,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "NEW",
-          "home": true,
-          "fdr": 3,
-          "xp": 14.31
-        },
-        {
           "gw": 17,
           "opponent": "IPS",
           "home": false,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 18,
           "opponent": "COV",
           "home": false,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 19,
           "opponent": "CRY",
           "home": true,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 20,
           "opponent": "ARS",
           "home": false,
           "fdr": 5,
-          "xp": 14.31
+          "xp": 11.13
+        },
+        {
+          "gw": 21,
+          "opponent": "BHA",
+          "home": true,
+          "fdr": 4,
+          "xp": 11.13
         }
       ],
       "career_minutes": 25,
       "data_confidence": 0.03
     },
     {
-      "id": 366,
-      "name": "Wirtz",
-      "team": 14,
-      "team_name": "LIV",
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": 16,
+      "team_name": "MUN",
       "pos": "MID",
-      "cost": 8.1,
-      "xp": 23.39,
-      "selected_by": 36.6,
+      "cost": 11.7,
+      "xp": 28.71,
+      "selected_by": 20.6,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "TOT",
-          "home": true,
-          "fdr": 3,
-          "xp": 5.71
-        },
-        {
           "gw": 17,
-          "opponent": "HUL",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
+          "opponent": "NFO",
+          "home": true,
+          "fdr": 2,
+          "xp": 7.01
         },
         {
           "gw": 18,
-          "opponent": "AVL",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
-        },
-        {
-          "gw": 19,
-          "opponent": "COV",
-          "home": true,
-          "fdr": 2,
-          "xp": 5.71
-        },
-        {
-          "gw": 20,
           "opponent": "SUN",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
-        }
-      ],
-      "career_minutes": 1231,
-      "data_confidence": 1.0
-    },
-    {
-      "id": 68,
-      "name": "Tavernier",
-      "team": 3,
-      "team_name": "BOU",
-      "pos": "MID",
-      "cost": 6.9,
-      "xp": 22.51,
-      "selected_by": 37.1,
-      "status": "a",
-      "news": "",
-      "starting": true,
-      "captain": false,
-      "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "COV",
           "home": true,
           "fdr": 2,
-          "xp": 5.5
-        },
-        {
-          "gw": 17,
-          "opponent": "TOT",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.5
-        },
-        {
-          "gw": 18,
-          "opponent": "CRY",
-          "home": false,
-          "fdr": 2,
-          "xp": 5.5
+          "xp": 7.01
         },
         {
           "gw": 19,
-          "opponent": "AVL",
-          "home": true,
-          "fdr": 3,
-          "xp": 5.5
-        },
-        {
-          "gw": 20,
           "opponent": "BHA",
           "home": false,
           "fdr": 4,
-          "xp": 5.5
+          "xp": 7.01
+        },
+        {
+          "gw": 20,
+          "opponent": "NEW",
+          "home": true,
+          "fdr": 3,
+          "xp": 7.01
+        },
+        {
+          "gw": 21,
+          "opponent": "AVL",
+          "home": false,
+          "fdr": 3,
+          "xp": 7.01
         }
       ],
-      "career_minutes": 1194,
+      "career_minutes": 1350,
       "data_confidence": 1.0
     },
     {
@@ -540,51 +487,51 @@
       "team": 17,
       "team_name": "NEW",
       "pos": "MID",
-      "cost": 6.5,
-      "xp": 22.24,
-      "selected_by": 24.0,
+      "cost": 6.6,
+      "xp": 23.69,
+      "selected_by": 24.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "BRE",
-          "home": false,
-          "fdr": 4,
-          "xp": 5.43
-        },
-        {
           "gw": 17,
           "opponent": "MCI",
           "home": true,
           "fdr": 4,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 18,
           "opponent": "NFO",
           "home": true,
           "fdr": 2,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 19,
           "opponent": "CHE",
           "home": false,
           "fdr": 4,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 20,
           "opponent": "MUN",
           "home": false,
           "fdr": 3,
-          "xp": 5.43
+          "xp": 5.79
+        },
+        {
+          "gw": 21,
+          "opponent": "FUL",
+          "home": true,
+          "fdr": 2,
+          "xp": 5.79
         }
       ],
-      "career_minutes": 1321,
+      "career_minutes": 1411,
       "data_confidence": 1.0
     },
     {
@@ -593,51 +540,104 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "MID",
-      "cost": 6.3,
-      "xp": 20.62,
-      "selected_by": 48.8,
+      "cost": 6.4,
+      "xp": 21.15,
+      "selected_by": 49.9,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 5.04
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 5.04
+          "xp": 5.17
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.17
         }
       ],
-      "career_minutes": 1330,
+      "career_minutes": 1420,
+      "data_confidence": 1.0
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": 3,
+      "team_name": "BOU",
+      "pos": "MID",
+      "cost": 6.8,
+      "xp": 21.08,
+      "selected_by": 34.0,
+      "status": "a",
+      "news": "",
+      "starting": true,
+      "captain": false,
+      "fixtures": [
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "home": false,
+          "fdr": 3,
+          "xp": 5.15
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "home": false,
+          "fdr": 2,
+          "xp": 5.15
+        },
+        {
+          "gw": 19,
+          "opponent": "AVL",
+          "home": true,
+          "fdr": 3,
+          "xp": 5.15
+        },
+        {
+          "gw": 20,
+          "opponent": "BHA",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.15
+        },
+        {
+          "gw": 21,
+          "opponent": "IPS",
+          "home": true,
+          "fdr": 2,
+          "xp": 5.15
+        }
+      ],
+      "career_minutes": 1274,
       "data_confidence": 1.0
     },
     {
@@ -646,104 +646,51 @@
       "team": 15,
       "team_name": "MCI",
       "pos": "FWD",
-      "cost": 15.8,
-      "xp": 25.55,
-      "selected_by": 78.1,
+      "cost": 15.9,
+      "xp": 28.76,
+      "selected_by": 78.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "HUL",
-          "home": true,
-          "fdr": 3,
-          "xp": 6.24
-        },
-        {
           "gw": 17,
           "opponent": "NEW",
           "home": false,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 18,
           "opponent": "EVE",
           "home": false,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 19,
           "opponent": "TOT",
           "home": true,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 20,
           "opponent": "LEE",
           "home": false,
           "fdr": 4,
-          "xp": 6.24
+          "xp": 7.02
+        },
+        {
+          "gw": 21,
+          "opponent": "NFO",
+          "home": true,
+          "fdr": 2,
+          "xp": 7.02
         }
       ],
-      "career_minutes": 1339,
-      "data_confidence": 1.0
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "team": 2,
-      "team_name": "AVL",
-      "pos": "FWD",
-      "cost": 7.1,
-      "xp": 21.04,
-      "selected_by": 31.5,
-      "status": "a",
-      "news": "",
-      "starting": true,
-      "captain": false,
-      "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "CHE",
-          "home": false,
-          "fdr": 4,
-          "xp": 5.14
-        },
-        {
-          "gw": 17,
-          "opponent": "LEE",
-          "home": true,
-          "fdr": 3,
-          "xp": 5.14
-        },
-        {
-          "gw": 18,
-          "opponent": "LIV",
-          "home": true,
-          "fdr": 4,
-          "xp": 5.14
-        },
-        {
-          "gw": 19,
-          "opponent": "BOU",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.14
-        },
-        {
-          "gw": 20,
-          "opponent": "EVE",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.14
-        }
-      ],
-      "career_minutes": 1098,
+      "career_minutes": 1429,
       "data_confidence": 1.0
     },
     {
@@ -752,51 +699,104 @@
       "team": 13,
       "team_name": "LEE",
       "pos": "FWD",
-      "cost": 6.4,
-      "xp": 17.16,
-      "selected_by": 27.1,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
-      "starting": false,
+      "cost": 6.5,
+      "xp": 26.26,
+      "selected_by": 29.2,
+      "status": "a",
+      "news": "",
+      "starting": true,
       "captain": false,
       "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "FUL",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.19
-        },
         {
           "gw": 17,
           "opponent": "AVL",
           "home": false,
           "fdr": 3,
-          "xp": 4.19
+          "xp": 6.41
         },
         {
           "gw": 18,
           "opponent": "HUL",
           "home": false,
           "fdr": 3,
-          "xp": 4.19
+          "xp": 6.41
         },
         {
           "gw": 19,
           "opponent": "EVE",
           "home": true,
           "fdr": 3,
-          "xp": 4.19
+          "xp": 6.41
         },
         {
           "gw": 20,
           "opponent": "MCI",
           "home": true,
           "fdr": 4,
-          "xp": 4.19
+          "xp": 6.41
+        },
+        {
+          "gw": 21,
+          "opponent": "TOT",
+          "home": false,
+          "fdr": 3,
+          "xp": 6.41
         }
       ],
-      "career_minutes": 1299,
+      "career_minutes": 1389,
+      "data_confidence": 1.0
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "team": 2,
+      "team_name": "AVL",
+      "pos": "FWD",
+      "cost": 7.0,
+      "xp": 20.92,
+      "selected_by": 30.1,
+      "status": "a",
+      "news": "",
+      "starting": false,
+      "captain": false,
+      "fixtures": [
+        {
+          "gw": 17,
+          "opponent": "LEE",
+          "home": true,
+          "fdr": 3,
+          "xp": 5.11
+        },
+        {
+          "gw": 18,
+          "opponent": "LIV",
+          "home": true,
+          "fdr": 4,
+          "xp": 5.11
+        },
+        {
+          "gw": 19,
+          "opponent": "BOU",
+          "home": false,
+          "fdr": 3,
+          "xp": 5.11
+        },
+        {
+          "gw": 20,
+          "opponent": "EVE",
+          "home": false,
+          "fdr": 3,
+          "xp": 5.11
+        },
+        {
+          "gw": 21,
+          "opponent": "MUN",
+          "home": true,
+          "fdr": 2,
+          "xp": 5.11
+        }
+      ],
+      "career_minutes": 1185,
       "data_confidence": 1.0
     }
   ],
@@ -808,50 +808,50 @@
       "team_name": "HUL",
       "pos": "GKP",
       "cost": 4.7,
-      "xp": 15.2,
-      "selected_by": 14.4,
+      "xp": 14.71,
+      "selected_by": 14.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MCI",
-          "home": false,
-          "fdr": 5,
-          "xp": 3.71
-        },
-        {
           "gw": 17,
           "opponent": "LIV",
           "home": true,
           "fdr": 4,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 18,
           "opponent": "LEE",
           "home": true,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 19,
           "opponent": "SUN",
           "home": false,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
         },
         {
           "gw": 20,
           "opponent": "NFO",
           "home": false,
           "fdr": 3,
-          "xp": 3.71
+          "xp": 3.59
+        },
+        {
+          "gw": 21,
+          "opponent": "ARS",
+          "home": true,
+          "fdr": 4,
+          "xp": 3.59
         }
       ],
-      "career_minutes": 1350,
+      "career_minutes": 1440,
       "data_confidence": 1.0
     },
     {
@@ -860,51 +860,51 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "DEF",
-      "cost": 5.7,
-      "xp": 18.88,
-      "selected_by": 53.6,
+      "cost": 5.8,
+      "xp": 22.03,
+      "selected_by": 55.2,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.61
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 4.61
+          "xp": 5.38
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 4.61
+          "xp": 5.38
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.38
         }
       ],
-      "career_minutes": 1228,
+      "career_minutes": 1314,
       "data_confidence": 1.0
     },
     {
@@ -913,51 +913,51 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "DEF",
-      "cost": 5.5,
-      "xp": 16.4,
-      "selected_by": 13.9,
+      "cost": 5.6,
+      "xp": 16.5,
+      "selected_by": 14.9,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.01
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 4.01
+          "xp": 4.03
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 4.01
+          "xp": 4.03
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 4.03
         }
       ],
-      "career_minutes": 1290,
+      "career_minutes": 1380,
       "data_confidence": 1.0
     },
     {
@@ -966,21 +966,14 @@
       "team": 1,
       "team_name": "ARS",
       "pos": "DEF",
-      "cost": 5.6,
+      "cost": 5.5,
       "xp": 16.23,
-      "selected_by": 40.3,
+      "selected_by": 38.0,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "home": true,
-          "fdr": 2,
-          "xp": 3.96
-        },
         {
           "gw": 17,
           "opponent": "CRY",
@@ -1006,6 +999,13 @@
           "gw": 20,
           "opponent": "BRE",
           "home": true,
+          "fdr": 3,
+          "xp": 3.96
+        },
+        {
+          "gw": 21,
+          "opponent": "HUL",
+          "home": false,
           "fdr": 3,
           "xp": 3.96
         }
@@ -1020,7 +1020,7 @@
       "team_name": "BRE",
       "pos": "MID",
       "cost": 5.0,
-      "xp": 58.62,
+      "xp": 45.57,
       "selected_by": 0.0,
       "status": "a",
       "news": "",
@@ -1028,148 +1028,95 @@
       "captain": true,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "NEW",
-          "home": true,
-          "fdr": 3,
-          "xp": 14.31
-        },
-        {
           "gw": 17,
           "opponent": "IPS",
           "home": false,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 18,
           "opponent": "COV",
           "home": false,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 19,
           "opponent": "CRY",
           "home": true,
           "fdr": 2,
-          "xp": 14.31
+          "xp": 11.13
         },
         {
           "gw": 20,
           "opponent": "ARS",
           "home": false,
           "fdr": 5,
-          "xp": 14.31
+          "xp": 11.13
+        },
+        {
+          "gw": 21,
+          "opponent": "BHA",
+          "home": true,
+          "fdr": 4,
+          "xp": 11.13
         }
       ],
       "career_minutes": 25,
       "data_confidence": 0.03
     },
     {
-      "id": 366,
-      "name": "Wirtz",
-      "team": 14,
-      "team_name": "LIV",
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": 16,
+      "team_name": "MUN",
       "pos": "MID",
-      "cost": 8.1,
-      "xp": 23.39,
-      "selected_by": 36.6,
+      "cost": 11.7,
+      "xp": 28.71,
+      "selected_by": 20.6,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "TOT",
-          "home": true,
-          "fdr": 3,
-          "xp": 5.71
-        },
-        {
           "gw": 17,
-          "opponent": "HUL",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
+          "opponent": "NFO",
+          "home": true,
+          "fdr": 2,
+          "xp": 7.01
         },
         {
           "gw": 18,
-          "opponent": "AVL",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
-        },
-        {
-          "gw": 19,
-          "opponent": "COV",
-          "home": true,
-          "fdr": 2,
-          "xp": 5.71
-        },
-        {
-          "gw": 20,
           "opponent": "SUN",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.71
-        }
-      ],
-      "career_minutes": 1231,
-      "data_confidence": 1.0
-    },
-    {
-      "id": 68,
-      "name": "Tavernier",
-      "team": 3,
-      "team_name": "BOU",
-      "pos": "MID",
-      "cost": 6.9,
-      "xp": 22.51,
-      "selected_by": 37.1,
-      "status": "a",
-      "news": "",
-      "starting": true,
-      "captain": false,
-      "fixtures": [
-        {
-          "gw": 16,
-          "opponent": "COV",
           "home": true,
           "fdr": 2,
-          "xp": 5.5
-        },
-        {
-          "gw": 17,
-          "opponent": "TOT",
-          "home": false,
-          "fdr": 3,
-          "xp": 5.5
-        },
-        {
-          "gw": 18,
-          "opponent": "CRY",
-          "home": false,
-          "fdr": 2,
-          "xp": 5.5
+          "xp": 7.01
         },
         {
           "gw": 19,
-          "opponent": "AVL",
-          "home": true,
-          "fdr": 3,
-          "xp": 5.5
-        },
-        {
-          "gw": 20,
           "opponent": "BHA",
           "home": false,
           "fdr": 4,
-          "xp": 5.5
+          "xp": 7.01
+        },
+        {
+          "gw": 20,
+          "opponent": "NEW",
+          "home": true,
+          "fdr": 3,
+          "xp": 7.01
+        },
+        {
+          "gw": 21,
+          "opponent": "AVL",
+          "home": false,
+          "fdr": 3,
+          "xp": 7.01
         }
       ],
-      "career_minutes": 1194,
+      "career_minutes": 1350,
       "data_confidence": 1.0
     },
     {
@@ -1178,51 +1125,51 @@
       "team": 17,
       "team_name": "NEW",
       "pos": "MID",
-      "cost": 6.5,
-      "xp": 22.24,
-      "selected_by": 24.0,
+      "cost": 6.6,
+      "xp": 23.69,
+      "selected_by": 24.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "BRE",
-          "home": false,
-          "fdr": 4,
-          "xp": 5.43
-        },
-        {
           "gw": 17,
           "opponent": "MCI",
           "home": true,
           "fdr": 4,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 18,
           "opponent": "NFO",
           "home": true,
           "fdr": 2,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 19,
           "opponent": "CHE",
           "home": false,
           "fdr": 4,
-          "xp": 5.43
+          "xp": 5.79
         },
         {
           "gw": 20,
           "opponent": "MUN",
           "home": false,
           "fdr": 3,
-          "xp": 5.43
+          "xp": 5.79
+        },
+        {
+          "gw": 21,
+          "opponent": "FUL",
+          "home": true,
+          "fdr": 2,
+          "xp": 5.79
         }
       ],
-      "career_minutes": 1321,
+      "career_minutes": 1411,
       "data_confidence": 1.0
     },
     {
@@ -1231,51 +1178,104 @@
       "team": 5,
       "team_name": "BHA",
       "pos": "MID",
-      "cost": 6.3,
-      "xp": 20.62,
-      "selected_by": 48.8,
+      "cost": 6.4,
+      "xp": 21.15,
+      "selected_by": 49.9,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "home": true,
-          "fdr": 2,
-          "xp": 5.04
-        },
-        {
           "gw": 17,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 18,
           "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 19,
           "opponent": "MUN",
           "home": true,
           "fdr": 2,
-          "xp": 5.04
+          "xp": 5.17
         },
         {
           "gw": 20,
           "opponent": "BOU",
           "home": true,
           "fdr": 3,
-          "xp": 5.04
+          "xp": 5.17
+        },
+        {
+          "gw": 21,
+          "opponent": "BRE",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.17
         }
       ],
-      "career_minutes": 1330,
+      "career_minutes": 1420,
+      "data_confidence": 1.0
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": 3,
+      "team_name": "BOU",
+      "pos": "MID",
+      "cost": 6.8,
+      "xp": 21.08,
+      "selected_by": 34.0,
+      "status": "a",
+      "news": "",
+      "starting": true,
+      "captain": false,
+      "fixtures": [
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "home": false,
+          "fdr": 3,
+          "xp": 5.15
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "home": false,
+          "fdr": 2,
+          "xp": 5.15
+        },
+        {
+          "gw": 19,
+          "opponent": "AVL",
+          "home": true,
+          "fdr": 3,
+          "xp": 5.15
+        },
+        {
+          "gw": 20,
+          "opponent": "BHA",
+          "home": false,
+          "fdr": 4,
+          "xp": 5.15
+        },
+        {
+          "gw": 21,
+          "opponent": "IPS",
+          "home": true,
+          "fdr": 2,
+          "xp": 5.15
+        }
+      ],
+      "career_minutes": 1274,
       "data_confidence": 1.0
     },
     {
@@ -1284,104 +1284,104 @@
       "team": 15,
       "team_name": "MCI",
       "pos": "FWD",
-      "cost": 15.8,
-      "xp": 25.55,
-      "selected_by": 78.1,
+      "cost": 15.9,
+      "xp": 28.76,
+      "selected_by": 78.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "HUL",
-          "home": true,
-          "fdr": 3,
-          "xp": 6.24
-        },
-        {
           "gw": 17,
           "opponent": "NEW",
           "home": false,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 18,
           "opponent": "EVE",
           "home": false,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 19,
           "opponent": "TOT",
           "home": true,
           "fdr": 3,
-          "xp": 6.24
+          "xp": 7.02
         },
         {
           "gw": 20,
           "opponent": "LEE",
           "home": false,
           "fdr": 4,
-          "xp": 6.24
+          "xp": 7.02
+        },
+        {
+          "gw": 21,
+          "opponent": "NFO",
+          "home": true,
+          "fdr": 2,
+          "xp": 7.02
         }
       ],
-      "career_minutes": 1339,
+      "career_minutes": 1429,
       "data_confidence": 1.0
     },
     {
-      "id": 166,
-      "name": "N.Jackson",
-      "team": 2,
-      "team_name": "AVL",
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": 13,
+      "team_name": "LEE",
       "pos": "FWD",
-      "cost": 7.1,
-      "xp": 21.04,
-      "selected_by": 31.5,
+      "cost": 6.5,
+      "xp": 26.26,
+      "selected_by": 29.2,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "CHE",
-          "home": false,
-          "fdr": 4,
-          "xp": 5.14
-        },
-        {
           "gw": 17,
-          "opponent": "LEE",
-          "home": true,
+          "opponent": "AVL",
+          "home": false,
           "fdr": 3,
-          "xp": 5.14
+          "xp": 6.41
         },
         {
           "gw": 18,
-          "opponent": "LIV",
-          "home": true,
-          "fdr": 4,
-          "xp": 5.14
+          "opponent": "HUL",
+          "home": false,
+          "fdr": 3,
+          "xp": 6.41
         },
         {
           "gw": 19,
-          "opponent": "BOU",
-          "home": false,
+          "opponent": "EVE",
+          "home": true,
           "fdr": 3,
-          "xp": 5.14
+          "xp": 6.41
         },
         {
           "gw": 20,
-          "opponent": "EVE",
+          "opponent": "MCI",
+          "home": true,
+          "fdr": 4,
+          "xp": 6.41
+        },
+        {
+          "gw": 21,
+          "opponent": "TOT",
           "home": false,
           "fdr": 3,
-          "xp": 5.14
+          "xp": 6.41
         }
       ],
-      "career_minutes": 1098,
+      "career_minutes": 1389,
       "data_confidence": 1.0
     }
   ],
@@ -1393,50 +1393,50 @@
       "team_name": "ARS",
       "pos": "GKP",
       "cost": 6.2,
-      "xp": 14.64,
-      "selected_by": 42.5,
+      "xp": 14.19,
+      "selected_by": 42.7,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MUN",
-          "home": true,
-          "fdr": 2,
-          "xp": 3.57
-        },
-        {
           "gw": 17,
           "opponent": "CRY",
           "home": false,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 18,
           "opponent": "FUL",
           "home": false,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 19,
           "opponent": "IPS",
           "home": true,
           "fdr": 2,
-          "xp": 3.57
+          "xp": 3.46
         },
         {
           "gw": 20,
           "opponent": "BRE",
           "home": true,
           "fdr": 3,
-          "xp": 3.57
+          "xp": 3.46
+        },
+        {
+          "gw": 21,
+          "opponent": "HUL",
+          "home": false,
+          "fdr": 3,
+          "xp": 3.46
         }
       ],
-      "career_minutes": 1329,
+      "career_minutes": 1419,
       "data_confidence": 1.0
     },
     {
@@ -1446,50 +1446,50 @@
       "team_name": "COV",
       "pos": "DEF",
       "cost": 3.9,
-      "xp": 15.04,
-      "selected_by": 6.2,
+      "xp": 15.28,
+      "selected_by": 6.0,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "BOU",
-          "home": false,
-          "fdr": 3,
-          "xp": 3.67
-        },
-        {
           "gw": 17,
           "opponent": "CHE",
           "home": true,
           "fdr": 3,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 18,
           "opponent": "BRE",
           "home": true,
           "fdr": 3,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 19,
           "opponent": "LIV",
           "home": false,
           "fdr": 4,
-          "xp": 3.67
+          "xp": 3.73
         },
         {
           "gw": 20,
           "opponent": "IPS",
           "home": false,
           "fdr": 2,
-          "xp": 3.67
+          "xp": 3.73
+        },
+        {
+          "gw": 21,
+          "opponent": "EVE",
+          "home": true,
+          "fdr": 3,
+          "xp": 3.73
         }
       ],
-      "career_minutes": 1126,
+      "career_minutes": 1216,
       "data_confidence": 1.0
     },
     {
@@ -1499,103 +1499,103 @@
       "team_name": "HUL",
       "pos": "DEF",
       "cost": 3.9,
-      "xp": 14.8,
-      "selected_by": 5.1,
+      "xp": 14.27,
+      "selected_by": 5.0,
       "status": "a",
       "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "MCI",
-          "home": false,
-          "fdr": 5,
-          "xp": 3.61
-        },
-        {
           "gw": 17,
           "opponent": "LIV",
           "home": true,
           "fdr": 4,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 18,
           "opponent": "LEE",
           "home": true,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 19,
           "opponent": "SUN",
           "home": false,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
         },
         {
           "gw": 20,
           "opponent": "NFO",
           "home": false,
           "fdr": 3,
-          "xp": 3.61
+          "xp": 3.48
+        },
+        {
+          "gw": 21,
+          "opponent": "ARS",
+          "home": true,
+          "fdr": 4,
+          "xp": 3.48
         }
       ],
-      "career_minutes": 1112,
+      "career_minutes": 1194,
       "data_confidence": 1.0
     },
     {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "team": 13,
-      "team_name": "LEE",
+      "id": 166,
+      "name": "N.Jackson",
+      "team": 2,
+      "team_name": "AVL",
       "pos": "FWD",
-      "cost": 6.4,
-      "xp": 17.16,
-      "selected_by": 27.1,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
+      "cost": 7.0,
+      "xp": 20.92,
+      "selected_by": 30.1,
+      "status": "a",
+      "news": "",
       "starting": false,
       "captain": false,
       "fixtures": [
         {
-          "gw": 16,
-          "opponent": "FUL",
-          "home": true,
-          "fdr": 2,
-          "xp": 4.19
-        },
-        {
           "gw": 17,
-          "opponent": "AVL",
-          "home": false,
+          "opponent": "LEE",
+          "home": true,
           "fdr": 3,
-          "xp": 4.19
+          "xp": 5.11
         },
         {
           "gw": 18,
-          "opponent": "HUL",
-          "home": false,
-          "fdr": 3,
-          "xp": 4.19
+          "opponent": "LIV",
+          "home": true,
+          "fdr": 4,
+          "xp": 5.11
         },
         {
           "gw": 19,
-          "opponent": "EVE",
-          "home": true,
+          "opponent": "BOU",
+          "home": false,
           "fdr": 3,
-          "xp": 4.19
+          "xp": 5.11
         },
         {
           "gw": 20,
-          "opponent": "MCI",
+          "opponent": "EVE",
+          "home": false,
+          "fdr": 3,
+          "xp": 5.11
+        },
+        {
+          "gw": 21,
+          "opponent": "MUN",
           "home": true,
-          "fdr": 4,
-          "xp": 4.19
+          "fdr": 2,
+          "xp": 5.11
         }
       ],
-      "career_minutes": 1299,
+      "career_minutes": 1185,
       "data_confidence": 1.0
     }
   ],
@@ -1606,14 +1606,14 @@
     "team_name": "BRE",
     "pos": "MID",
     "cost": 5.0,
-    "xp": 58.62,
+    "xp": 45.57,
     "selected_by": 0.0,
     "status": "a",
     "news": "",
     "starting": true,
     "captain": true,
-    "captain_score": 11.29,
-    "gw_xp": 14.31
+    "captain_score": 8.78,
+    "gw_xp": 11.13
   },
   "vice_captain": {
     "id": 411,
@@ -1621,19 +1621,19 @@
     "team": 15,
     "team_name": "MCI",
     "pos": "FWD",
-    "cost": 15.8,
-    "xp": 25.55,
-    "selected_by": 78.1,
+    "cost": 15.9,
+    "xp": 28.76,
+    "selected_by": 78.8,
     "status": "a",
     "news": "",
     "starting": true,
     "captain": false,
-    "captain_score": 4.92,
-    "gw_xp": 6.24
+    "captain_score": 5.54,
+    "gw_xp": 7.02
   },
-  "predicted_points": 319.3,
-  "total_cost": 97.6,
-  "budget_left": 4.0,
+  "predicted_points": 310.3,
+  "total_cost": 101.5,
+  "budget_left": 0.4,
   "differentials": [
     {
       "id": 100,
@@ -1642,32 +1642,44 @@
       "team_name": "BRE",
       "pos": "MID",
       "cost": 5.0,
-      "xp": 58.62,
+      "xp": 45.57,
       "selected_by": 0.0,
       "status": "a",
       "news": ""
     },
     {
-      "id": 223,
-      "name": "Mateta",
-      "team": 8,
-      "team_name": "CRY",
-      "pos": "FWD",
-      "cost": 6.4,
-      "xp": 24.35,
-      "selected_by": 3.2,
+      "id": 483,
+      "name": "Ndoye",
+      "team": 18,
+      "team_name": "NFO",
+      "pos": "MID",
+      "cost": 5.4,
+      "xp": 25.13,
+      "selected_by": 0.4,
       "status": "a",
       "news": ""
     },
     {
-      "id": 105,
-      "name": "Anthony",
+      "id": 95,
+      "name": "O.Dango",
       "team": 4,
       "team_name": "BRE",
       "pos": "MID",
-      "cost": 5.9,
-      "xp": 23.21,
-      "selected_by": 0.4,
+      "cost": 6.4,
+      "xp": 24.44,
+      "selected_by": 4.7,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 155,
+      "name": "Enzo",
+      "team": 15,
+      "team_name": "MCI",
+      "pos": "MID",
+      "cost": 6.8,
+      "xp": 23.12,
+      "selected_by": 4.1,
       "status": "a",
       "news": ""
     },
@@ -1684,50 +1696,38 @@
       "news": ""
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "team": 7,
-      "team_name": "COV",
+      "id": 53,
+      "name": "Manzambi",
+      "team": 2,
+      "team_name": "AVL",
+      "pos": "MID",
+      "cost": 6.2,
+      "xp": 22.69,
+      "selected_by": 8.7,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 566,
+      "name": "Silva",
+      "team": 3,
+      "team_name": "BOU",
+      "pos": "DEF",
+      "cost": 5.3,
+      "xp": 21.41,
+      "selected_by": 7.6,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "team": 5,
+      "team_name": "BHA",
       "pos": "MID",
       "cost": 5.1,
-      "xp": 22.35,
-      "selected_by": 4.5,
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "team": 4,
-      "team_name": "BRE",
-      "pos": "MID",
-      "cost": 6.3,
-      "xp": 22.24,
-      "selected_by": 2.5,
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 155,
-      "name": "Enzo",
-      "team": 15,
-      "team_name": "MCI",
-      "pos": "MID",
-      "cost": 6.8,
-      "xp": 21.77,
-      "selected_by": 4.1,
-      "status": "a",
-      "news": ""
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "team": 8,
-      "team_name": "CRY",
-      "pos": "MID",
-      "cost": 5.5,
-      "xp": 20.78,
-      "selected_by": 0.5,
+      "xp": 21.37,
+      "selected_by": 6.1,
       "status": "a",
       "news": ""
     }
@@ -1741,14 +1741,14 @@
       "team_name": "BRE",
       "pos": "MID",
       "cost": 5.0,
-      "xp": 58.62,
+      "xp": 45.57,
       "selected_by": 0.0,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": true,
-      "captain_score": 11.29,
-      "gw_xp": 14.31
+      "captain_score": 8.78,
+      "gw_xp": 11.13
     },
     {
       "id": 411,
@@ -1756,47 +1756,47 @@
       "team": 15,
       "team_name": "MCI",
       "pos": "FWD",
-      "cost": 15.8,
-      "xp": 25.55,
-      "selected_by": 78.1,
+      "cost": 15.9,
+      "xp": 28.76,
+      "selected_by": 78.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
-      "captain_score": 4.92,
-      "gw_xp": 6.24
+      "captain_score": 5.54,
+      "gw_xp": 7.02
     },
     {
-      "id": 366,
-      "name": "Wirtz",
-      "team": 14,
-      "team_name": "LIV",
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": 16,
+      "team_name": "MUN",
       "pos": "MID",
-      "cost": 8.1,
-      "xp": 23.39,
-      "selected_by": 36.6,
+      "cost": 11.7,
+      "xp": 28.71,
+      "selected_by": 20.6,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
-      "captain_score": 4.51,
-      "gw_xp": 5.71
+      "captain_score": 5.53,
+      "gw_xp": 7.01
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "team": 3,
-      "team_name": "BOU",
-      "pos": "MID",
-      "cost": 6.9,
-      "xp": 22.51,
-      "selected_by": 37.1,
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": 13,
+      "team_name": "LEE",
+      "pos": "FWD",
+      "cost": 6.5,
+      "xp": 26.26,
+      "selected_by": 29.2,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
-      "captain_score": 4.34,
-      "gw_xp": 5.5
+      "captain_score": 5.06,
+      "gw_xp": 6.41
     },
     {
       "id": 453,
@@ -1804,26 +1804,38 @@
       "team": 17,
       "team_name": "NEW",
       "pos": "MID",
-      "cost": 6.5,
-      "xp": 22.24,
-      "selected_by": 24.0,
+      "cost": 6.6,
+      "xp": 23.69,
+      "selected_by": 24.8,
       "status": "a",
       "news": "",
       "starting": true,
       "captain": false,
-      "captain_score": 4.28,
-      "gw_xp": 5.43
+      "captain_score": 4.57,
+      "gw_xp": 5.79
     }
   ],
   "chip_recommendation": {
     "chip": null,
     "rationale": "No standout chip opportunity this week \u2014 hold.",
-    "target_gw": 16
+    "target_gw": 17
   },
-  "transfers_made": 1,
-  "hit_cost": 0,
-  "net_gain": 72.6,
+  "transfers_made": 2,
+  "hit_cost": 4,
+  "net_gain": 44.7,
   "transfers_in": [
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": 16,
+      "team_name": "MUN",
+      "pos": "MID",
+      "cost": 11.7,
+      "xp": 28.71,
+      "selected_by": 20.6,
+      "status": "a",
+      "news": ""
+    },
     {
       "id": 100,
       "name": "Carvalho",
@@ -1831,7 +1843,7 @@
       "team_name": "BRE",
       "pos": "MID",
       "cost": 5.0,
-      "xp": 58.62,
+      "xp": 45.57,
       "selected_by": 0.0,
       "status": "a",
       "news": ""
@@ -1845,12 +1857,24 @@
       "team_name": "CHE",
       "pos": "MID",
       "cost": 8.0,
-      "xp": 19.1,
-      "selected_by": 41.2,
+      "xp": 17.85,
+      "selected_by": 42.3,
+      "status": "a",
+      "news": ""
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": 14,
+      "team_name": "LIV",
+      "pos": "MID",
+      "cost": 8.1,
+      "xp": 21.49,
+      "selected_by": 37.3,
       "status": "a",
       "news": ""
     }
   ],
-  "baseline_points": 246.7,
+  "baseline_points": 261.6,
   "worth_it": true
 }
